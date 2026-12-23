@@ -1,0 +1,13 @@
+{
+  "id": "arm",
+  "title": "Your biceps pulls about eight times harder than the weight you hold",
+  "voice": "am_michael",
+  "scenes": [
+    {"id": "hold", "say": "Hold five kilos like this, and your biceps pulls with about forty."},
+    {"id": "inside", "say": "Look inside. The muscle is tied to your forearm, just past the elbow."},
+    {"id": "distance", "say": "That's four centimetres from the hinge. The weight is thirty two."},
+    {"id": "lever", "say": "So the muscle has to pull eight times harder than the weight pushes down."},
+    {"id": "speed", "say": "Sounds like bad design. But when it shortens one centimetre, your hand moves eight."},
+    {"id": "end", "say": "Your arm gave up strength to get speed. What should I x-ray next?"}
+  ]
+}

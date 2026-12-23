@@ -1,0 +1,13 @@
+{
+  "id": "door",
+  "title": "Why door handles are never next to the hinge",
+  "voice": "am_michael",
+  "scenes": [
+    {"id": "hinge", "say": "Push a door right next to its hinge, and it barely moves."},
+    {"id": "handle", "say": "Push it at the handle, and one finger is enough."},
+    {"id": "same", "say": "Same door. Same you. Only the distance changed."},
+    {"id": "lever", "say": "A door is a lever. Its turning force is your push, times your distance from the hinge."},
+    {"id": "eight", "say": "So ten centimetres from the hinge, you need eight times the push you need at eighty."},
+    {"id": "end", "say": "That's why handles sit on the far side. What else in your house is secretly a lever?"}
+  ]
+}
